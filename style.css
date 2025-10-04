@@ -1,0 +1,289 @@
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffffba;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      position: sticky;
+      top: 0;
+      background: white;
+      border-bottom: 1px solid #ddd;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      z-index: 1000;
+    }
+    nav .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 60px;
+    }
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #b91c1c;
+    }
+    nav .links a {
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 14px;
+      color: #333;
+      border-bottom: 2px solid transparent;
+      padding-bottom: 4px;
+      transition: 0.2s;
+    }
+    nav .links a:hover {
+      color: #b91c1c;
+      border-color: #b91c1c;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: #1f2937;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 18px;
+      opacity: 0.9;
+      margin-bottom: 30px;
+    }
+    .hero a {
+      display: inline-block;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      background: #b91c1c;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .hero a:hover {
+      background: #991b1b;
+    }
+
+    /* Section headings */
+    section h2 {
+      text-align: center;
+      font-size: 28px;
+      margin: 40px 0 20px;
+    }
+
+    /* Features */
+    .features {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .feature {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: 0.2s;
+    }
+    .feature:hover {
+      transform: scale(1.02);
+    }
+    .feature img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+    .feature div {
+      padding: 16px;
+    }
+    .feature h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+    .feature p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    /* Catalog */
+    .catalog {
+      max-width: 1100px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .catalog input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 20px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 16px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      display: flex;
+      flex-direction: column;
+    }
+    .card span {
+      font-size: 14px;
+      background: #fee2e2;
+      color: #b91c1c;
+      padding: 4px 8px;
+      border-radius: 5px;
+      text-transform: uppercase;
+      font-weight: bold;
+    }
+    .card h3 {
+      font-size: 20px;
+      margin: 12px 0;
+    }
+    .card p {
+      flex-grow: 1;
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 10px;
+    }
+    .card .price {
+      font-weight: bold;
+      font-size: 18px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+    .card button {
+      text-align: center;
+      padding: 10px;
+      background: #b91c1c;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .card button:hover {
+      background: #991b1b;
+    }
+
+    /* Cart */
+    .cart {
+      max-width: 1100px;
+      margin: 30px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .cart h2 {
+      margin-bottom: 15px;
+    }
+    .cart ul {
+      list-style: none;
+      padding: 0;
+    }
+    .cart li {
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      justify-content: space-between;
+    }
+    .cart button {
+      margin-top: 15px;
+      width: 100%;
+      padding: 12px;
+      background: #b91c1c;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .cart button:hover {
+      background: #991b1b;
+    }
+
+    /* Contact form */
+    .contact {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .contact label {
+      font-size: 14px;
+      display: block;
+      margin-bottom: 6px;
+    }
+    .contact input, .contact textarea {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 16px;
+      font-size: 14px;
+    }
+    .contact button {
+      width: 100%;
+      padding: 12px;
+      background: #b91c1c;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .contact button:hover {
+      background: #991b1b;
+    }
+    .contact #contactMessage {
+      margin-bottom: 16px;
+      padding: 10px;
+      border-radius: 6px;
+      background: #d1fae5;
+      color: #065f46;
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #f87171;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }

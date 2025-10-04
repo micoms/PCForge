@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Dev Case Study #2: PC Parts Online Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="container">
+      <div class="logo">PC Forge</div>
+      <div class="links">
+        <a href="#">Home</a>
+        <a href="#features">Why Us?</a>
+        <a href="#catalog">Parts Catalog</a>
+        <a href="#cart">Cart</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Build Your Dream Rig with the Best Components</h2>
+    <p>From CPUs to GPUs, find high-quality, guaranteed computer parts for every budget and build.</p>
+    <a href="#catalog">Shop the Catalog</a>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <h2>Why Shop with PC Forge?</h2>
+    <div class="features">
+      <div class="feature">
+        <img src="https://placehold.co/600x400/dc2626/ffffff?text=Extreme+Performance" alt="">
+        <div>
+          <h3>Extreme Performance</h3>
+          <p>We stock only the fastest processors, graphics cards, and memory kits for competitive gaming.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <img src="https://placehold.co/600x400/facc15/000000?text=Wide+Compatibility" alt="">
+        <div>
+          <h3>Wide Compatibility</h3>
+          <p>Every product listing includes detailed specs to ensure seamless compatibility with your existing rig.</p>
+        </div>
+      </div>
+      <div class="feature">
+        <img src="https://placehold.co/600x400/22c55e/ffffff?text=Guaranteed+Warranty" alt="">
+        <div>
+          <h3>Guaranteed Warranty</h3>
+          <p>All components come with a minimum 1-year local warranty for peace of mind.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog -->
+  <section id="catalog" class="catalog">
+    <h2>PC Parts Catalog</h2>
+    <p style="text-align:center;color:#666;margin-bottom:20px;">Search for CPUs, GPUs, RAM, and more. Prices in PHP.</p>
+    <input type="text" id="searchInput" placeholder="Search for Ryzen, Graphics Card, 32GB, etc.">
+    <div id="serviceCardContainer" class="cards"></div>
+  </section>
+
+  <!-- Cart -->
+  <section id="cart" class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cartList"></ul>
+    <p><strong>Total: ₱<span id="cartTotal">0.00</span></strong></p>
+    <button onclick="checkout()">Checkout</button>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Our Sales Team</h2>
+    <p>Need help with compatibility or large orders? Fill out the form and we'll get back to you quickly.</p>
+    <div id="contactMessage"></div>
+    <form onsubmit="event.preventDefault(); showContactMessage();">
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" required>
+      <label for="email">Email Address</label>
+      <input type="email" id="email" required>
+      <label for="message">Your Inquiry</label>
+      <textarea id="message" rows="4" required></textarea>
+      <button type="submit">Send Inquiry</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 PC Forge. All rights reserved. | <a href="#contact">Support</a></p>
+  </footer>
+ <script src="script.js"></script>   
+</body>
+</html>
